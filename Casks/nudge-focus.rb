@@ -1,10 +1,10 @@
 cask "nudge-focus" do
-  version "1.5,202612120749"
-  sha256 "e72fe05ddc4c2e173ed42fc54672c7b9cdb5355913c74505e5d70e159ec5e2af"
+  version "2.0.3,202612291931"
+  sha256 "714aaa1922a61c0832e1cd83bd119409b12f147edcf98fe470f52dbe38297e3a"
 
   url "https://nudgefocus.app/releases/Nudge-#{version.csv.first}-#{version.csv.second}.dmg"
-  name "Nudge Focus"
-  desc "App and website blocker with Pomodoro timer and local time tracking"
+  name "Nudge"
+  desc "App and website blocker, offline dictation, clipboard history, and screenshots"
   homepage "https://nudgefocus.app/"
 
   livecheck do
@@ -14,7 +14,7 @@ cask "nudge-focus" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :sonoma
 
   app "Nudge.app"
 
