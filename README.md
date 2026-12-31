@@ -1,21 +1,24 @@
-# Homebrew Tap for Nudge
+# Homebrew tap for Nudge
 
-Mac app and website blocker, offline voice dictation, clipboard history, and screenshots.
-
-Install [Nudge](https://nudgefocus.app/) for macOS (Apple silicon, macOS 14+) via Homebrew:
+[Nudge](https://nudgefocus.app/) is a Mac app that combines a focus blocker, offline dictation, clipboard history and screenshot redaction. It costs $12.99 once.
 
 ```bash
 brew install --cask nikushiks/tap/nudge-focus
 ```
 
-Or tap first:
+## What is in the app
 
-```bash
-brew tap nikushiks/tap
-brew install --cask nudge-focus
-```
+- **Focus:** blocks chosen apps and websites during a session, with Pomodoro and schedules. Works in Safari, Chrome, Arc, Brave, Edge, Opera, Vivaldi and supported Chromium browsers.
+- **Voice:** offline dictation with six on-device models. Most need one download first.
+- **Clipboard:** searchable history with pins and Paste Stack. Off until you turn it on.
+- **Capture:** area and window screenshots, arrows, solid redaction and text copy.
 
-- Native Swift app for Apple silicon Macs (M1 and later, macOS 14+)
-- Blocks chosen apps and websites across Safari, Chrome, Arc, Brave, Edge, Opera, Vivaldi, and other Chromium browsers
-- Built-in Pomodoro timer with live menu bar countdown and optional local-only time tracking (apps, websites, Claude Code, Codex)
-- 7-day free trial per Mac (no account, no card), then $12.99 once for Lifetime Access
+## Requirements and price
+
+- Apple silicon Mac (M1 or later), macOS 14 or later
+- 7-day trial per Mac, with no sign-up, email or card to start
+- $12.99 once for one Mac, plus any tax
+
+The app is not open source. This repository contains only the Homebrew cask.
+
+This is not the [macadmins Nudge](https://github.com/macadmins/nudge), which reminds people to update macOS. That one is `brew install --cask nudge`.

@@ -1,10 +1,10 @@
 cask "nudge-focus" do
-  version "2.0.3,202612291931"
-  sha256 "714aaa1922a61c0832e1cd83bd119409b12f147edcf98fe470f52dbe38297e3a"
+  version "2.0.7,202612301804"
+  sha256 "51d8541dc87756a3a21c13713deba681e01683efdaad8fb2d417544faee55f97"
 
   url "https://nudgefocus.app/releases/Nudge-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Nudge"
-  desc "App and website blocker, offline dictation, clipboard history, and screenshots"
+  desc "Focus blocker, offline dictation, clipboard history and screenshot redaction"
   homepage "https://nudgefocus.app/"
 
   livecheck do
